@@ -129,7 +129,7 @@ and excluded from version control.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/hotel_frontdesk_agent_v2.git
+git clone https://github.com/RDilshan2000/hotel-frontdesk-ai-agent.git
 cd hotel_frontdesk_agent_v2
 ```
 
